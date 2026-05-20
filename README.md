@@ -20,7 +20,7 @@ I build tools at the intersection of security and developer experience — thing
 
 ## Featured
 
-### [Spillcheck](https://github.com/piyush-su/leak-tester) — find the gaps in your VPN before your users do
+### [Spillcheck](https://github.com/SuperUnlimited/spillcheck) — find the gaps in your VPN before your users do
 
 Adversarial probe suite + AI-written audit report. Points a live VPN connection at simulated real-world failures and tells you exactly what leaked, why, and how to fix it.
 
