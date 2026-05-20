@@ -25,7 +25,9 @@ AI is baked into how I build, not just what I build with. I write tools that use
 
 ## How I work
 
-I like problems where correctness isn't optional. Multi-process architectures. Protocol-level debugging. The class of bugs that only surface when the network drops at exactly the wrong moment.
+Architecture first. I spend disproportionate time on the decisions that are expensive to undo—process boundaries, state ownership, contract surfaces between components. Getting those right up front means the implementation almost writes itself.
+
+I like problems where correctness isn't optional. Multi-process systems. Cross-language interop. State machines that have to recover cleanly from conditions you can't predict in advance. The design work that happens before the first line of code is where I do my best thinking.
 
 I move fast on the things that are well-understood, slow on the things that matter. Surgical changes over broad rewrites. Every cross-platform build is a chance to catch something the other platform hides.
 
