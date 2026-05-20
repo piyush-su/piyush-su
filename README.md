@@ -8,13 +8,34 @@
 [![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org)
 [![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)](https://en.wikipedia.org/wiki/C_(programming_language))
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
-[![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)](https://qt.io)
+[![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)](https://swift.org)
+[![Qt](https://img.shields.io/badge/Qt%206-41CD52?style=flat-square&logo=qt&logoColor=white)](https://qt.io)
 
 </div>
 
 ---
 
 Security software has to be right. Developer tools should tell you when it isn't. That's what I build.
+
+I work across the full systems stack—from C FFI and Rust async runtimes to Go services, Qt 6 UIs, and AI-powered analysis pipelines. Cross-platform by default. Security-critical by design.
+
+AI is baked into how I build, not just what I build with. I write tools that use Claude to do the analysis work that doesn't scale—correlating probe signals, explaining root causes, generating audit reports that would otherwise take hours.
+
+---
+
+## How I work
+
+I like problems where correctness isn't optional. Multi-process architectures. Protocol-level debugging. The class of bugs that only surface when the network drops at exactly the wrong moment.
+
+I move fast on the things that are well-understood, slow on the things that matter. Surgical changes over broad rewrites. Every cross-platform build is a chance to catch something the other platform hides.
+
+Heavy Claude Code user. I treat AI as a collaborator in the loop—not a shortcut around thinking.
+
+---
+
+## Interests
+
+Network privacy and adversarial testing. Building tools that punch above their weight. The gap between what QA catches and what users actually hit in the field. Designing systems that stay honest when conditions get hostile.
 
 ---
 
@@ -23,11 +44,12 @@ Security software has to be right. Developer tools should tell you when it isn't
 | Domain | Tools |
 | --- | --- |
 | Systems | Go · Rust · C |
-| Networking | WireGuard · OpenVPN · DNS-over-HTTPS |
-| Desktop | Qt 5 · QML · CMake |
+| Networking | WireGuard · OpenVPN · DoH · DoT · nftables |
+| Async runtime | Tokio |
+| Desktop | Qt 6 · QML · CMake |
 | Mobile | Swift · Kotlin |
-| AI tooling | Claude API · Anthropic SDK |
-| Build | CMake · Ninja · Cargo |
+| AI | Claude API · Anthropic SDK |
+| Build | CMake · Ninja · Cargo · GitLab CI |
 
 ---
 
