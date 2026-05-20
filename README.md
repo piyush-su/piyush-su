@@ -14,7 +14,7 @@
 
 ---
 
-I build tools at the intersection of security and developer experience — things that surface what manual testing misses, and systems that have to be correct under adversarial conditions.
+Security software has to be right. Developer tools should tell you when it isn't. That's what I build.
 
 ---
 
