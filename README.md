@@ -18,23 +18,6 @@ I build tools at the intersection of security and developer experience — thing
 
 ---
 
-## Featured
-
-### [Spillcheck](https://github.com/SuperUnlimited/spillcheck) — find the gaps in your VPN before your users do
-
-Adversarial probe suite + AI-written audit report. Points a live VPN connection at simulated real-world failures and tells you exactly what leaked, why, and how to fix it.
-
-**Catches:** DNS leaks · IP exposure · WebRTC/STUN · routing gaps · local network leaks · disruption events (tunnel kill, DNS hijack, interface change)
-
-**AI analysis:** Claude runs three sequential passes over probe results — generates unique DNS labels per session to defeat caching, correlates signals across before/during/after disruption windows, produces plain-English remediation steps with severity verdict.
-
-```sh
-go install github.com/piyush-su/leak-tester/cmd/spillcheck@latest
-spillcheck run --disrupt all --report
-```
-
----
-
 ## Stack
 
 | Domain | Tools |
