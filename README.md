@@ -7,6 +7,7 @@
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev)
 [![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org)
 [![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)](https://en.wikipedia.org/wiki/C_(programming_language))
+[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)](https://swift.org)
 [![Qt](https://img.shields.io/badge/Qt%206-41CD52?style=flat-square&logo=qt&logoColor=white)](https://qt.io)
@@ -45,7 +46,7 @@ Network privacy and adversarial testing. Building tools that punch above their w
 
 | Domain | Tools |
 | --- | --- |
-| Systems | Go · Rust · C |
+| Systems | Go · Rust · C · C++ |
 | Networking | WireGuard · OpenVPN · DoH · DoT · nftables |
 | Async runtime | Tokio |
 | Desktop | Qt 6 · QML · CMake |
