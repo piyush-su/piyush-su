@@ -57,14 +57,6 @@ Network privacy and adversarial testing. Building tools that punch above their w
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=piyush-su&show_icons=true&hide_border=true&theme=default&count_private=true&include_all_commits=true)
-
-</div>
-
----
-
-<div align="center">
-
 [piyush.aggarwal@superunlimited.com](mailto:piyush.aggarwal@superunlimited.com)
 
 </div>
