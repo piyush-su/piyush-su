@@ -18,27 +18,11 @@
 
 Security software has to be right. Developer tools should tell you when it isn't. That's what I build.
 
-I work across the full systems stack—from C FFI and Rust async runtimes to Go services, Qt 6 UIs, and AI-powered analysis pipelines. Cross-platform by default. Security-critical by design.
+Architecture first—process boundaries, state ownership, contract surfaces between components. Full systems stack: C FFI and Rust async runtimes to Go services and Qt 6 UIs. Cross-platform by default. Security-critical by design.
 
-AI is baked into how I build, not just what I build with. I write tools that use Claude to do the analysis work that doesn't scale—correlating probe signals, explaining root causes, generating audit reports that would otherwise take hours.
+Drawn to network privacy, adversarial testing, and the bugs that only surface when conditions get hostile. Heavy Claude Code user—AI as collaborator, not shortcut.
 
----
-
-## How I work
-
-Architecture first. I spend disproportionate time on the decisions that are expensive to undo—process boundaries, state ownership, contract surfaces between components. Getting those right up front means the implementation almost writes itself.
-
-I like problems where correctness isn't optional. Multi-process systems. Cross-language interop. State machines that have to recover cleanly from conditions you can't predict in advance. The design work that happens before the first line of code is where I do my best thinking.
-
-I move fast on the things that are well-understood, slow on the things that matter. Surgical changes over broad rewrites. Every cross-platform build is a chance to catch something the other platform hides.
-
-Heavy Claude Code user. I treat AI as a collaborator in the loop—not a shortcut around thinking.
-
----
-
-## Interests
-
-Network privacy and adversarial testing. Building tools that punch above their weight. The gap between what QA catches and what users actually hit in the field. Designing systems that stay honest when conditions get hostile.
+Async communicator. Messages over meetings, always.
 
 ---
 
